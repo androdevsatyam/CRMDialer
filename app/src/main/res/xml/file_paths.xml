@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path
+        name="recordings"
+        path="CRM_Call_Recordings/" />
+    <external-path
+        name="external_recordings"
+        path="Documents/CRM_Call_Recordings/" />
+    <!-- For internal app files (getExternalFilesDir) -->
+    <external-files-path
+        name="recordings"
+        path="Music/CRM_Call_Recordings/" />
+
+    <!-- Optional: allow whole Music folder -->
+    <external-files-path
+        name="music"
+        path="Music/" />
+</paths>
+
